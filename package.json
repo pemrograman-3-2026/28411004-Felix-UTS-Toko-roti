@@ -13,7 +13,10 @@
   "dependencies": {
     "@prisma/client": "^5.22.0",
     "bcrypt": "^6.0.0",
+<<<<<<< HEAD
     "cors": "^2.8.6",
+=======
+>>>>>>> 55e9bd4369a7d24a963611cc35d412e1e0b2c6da
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",

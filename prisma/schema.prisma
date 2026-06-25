@@ -26,6 +26,7 @@ model User {
   rotis    Roti[] 
 }
 
+<<<<<<< HEAD
 model Kategori {
   id    Int    @id @default(autoincrement())
   nama  String
@@ -43,4 +44,13 @@ model Roti {
 
   kategoriId Int?
   kategori   Kategori?  @relation(fields: [kategoriId], references: [id])
+=======
+model Roti {
+  id      Int    @id @default(autoincrement())
+  nama    String
+  harga   Int
+
+  userId  Int
+  user    User   @relation(fields: [userId], references: [id])
+>>>>>>> 55e9bd4369a7d24a963611cc35d412e1e0b2c6da
 }
